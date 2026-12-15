@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sneha Raha 👋
 
-<!--
-**Sneharaha/Sneharaha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | MCA Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an MCA student passionate about data analytics, exploring datasets, identifying patterns, and turning raw data into meaningful insights.
+
+### 👩‍💻 About Me
+- 🎓 Pursuing MCA
+- 📊 Aspiring Data Analyst
+- 🌱 Currently developing my skills in SQL, Python, Excel and Tableau
+- 💡 Interested in data-driven decision making and business analytics
+
+### 🛠️ Technical Skills
+- SQL
+- Python
+- Microsoft Excel
+- C
+- Tableau
+
+### 📂 Projects
+- SQL Data Job Analysis
+- SentinelAI – Network Intrusion Detection System
+- Excel Data Analysis
+- Tableau Dashboard
+
+### 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/sneha-raha-511330269
+
+
+
